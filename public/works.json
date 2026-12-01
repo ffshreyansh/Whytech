@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "ordit",
+    "title": "Ordit: Order Editor",
+    "tagline": "Self-serve post-purchase order editing built directly into Shopify.",
+    "category": "Shopify app development",
+    "meta": {
+      "client": "Ordit (In-house product)",
+      "year": "2026",
+      "timeline": "Q4 2026",
+      "services": [
+        "Shopify app development",
+        "Product design",
+        "Full-stack engineering"
+      ],
+      "liveUrl": "https://www.getordit.com"
+    },
+    "overview": "Ordit is a Shopify app built to eliminate post-purchase support tickets caused by checkout mistakes. It embeds a self-serve editing portal directly on Shopify's Order Status page while giving merchants strict control over editing windows and eligible product additions.",
+    "challenge": "Post-purchase mistakes like typos in shipping addresses or wrong clothing sizes create high-friction support burdens. Merchants waste hours manually editing or canceling orders, while buyers face anxiety waiting for a reply before the warehouse packs the wrong item.",
+    "approach": [
+      {
+        "step": 1,
+        "title": "Native buyer experience",
+        "description": "Designed a frictionless self-serve portal directly on the native Shopify Order Status page with live countdown timers."
+      },
+      {
+        "step": 2,
+        "title": "Merchant guardrails",
+        "description": "Built configurable edit timeframes, collection and tag restrictions, and automated order syncing to protect fulfillment workflows."
+      },
+      {
+        "step": 3,
+        "title": "Freemium launch",
+        "description": "Packaged the app with a product-led Basic and Growth pricing model and launched it live on the Shopify App Store."
+      }
+    ],
+    "solution": [
+      {
+        "title": "Frictionless buyer portal",
+        "description": "Instant edits for shipping addresses, contact emails, order notes, product variants, quantities, and new item additions."
+      },
+      {
+        "title": "Strict merchant guardrails",
+        "description": "Custom edit windows (30 to 120 minutes) and collection or tag rules to prevent out-of-stock or restricted SKU conflicts."
+      },
+      {
+        "title": "Operations sync",
+        "description": "Automated order tagging, status updates, filtering, and built-in analytics integrated directly into the merchant workflow."
+      }
+    ],
+    "outcome": [
+      "Shifts repetitive address and size-swap requests from human support agents to automated self-service.",
+      "Increases average order value by turning post-purchase edits into an organic upsell opportunity.",
+      "Approved and launched live on the Shopify App Store with zero fulfillment disruption."
+    ],
+    "builtWith": [
+      "Shopify",
+      "Next.js",
+      "TypeScript",
+      "Shopify Customer Accounts"
+    ],
+    "nextProject": {
+      "slug": "by-the-mountain",
+      "title": "By The Mountain"
+    }
+  },
+  {
+    "slug": "by-the-mountain",
+    "title": "By The Mountain",
+    "tagline": "A clean, custom Shopify storefront for a Kashmiri cold-pressed juice brand.",
+    "category": "Shopify development",
+    "meta": {
+      "client": "By The Mountain",
+      "year": "2026",
+      "timeline": "8 weeks",
+      "services": [
+        "Shopify development",
+        "Custom theme design",
+        "SEO"
+      ],
+      "liveUrl": "https://bythemountain.com"
+    },
+    "overview": "By The Mountain sources fruit from high-altitude Kashmiri orchards for their preservative-free cold-pressed juices. We translated a rough Figma wireframe into a heavily customized, mobile-first Shopify storefront that feels as clean and honest as the product.",
+    "challenge": "The client needed a bespoke, illustration-heavy design built on a tight timeline and $500 budget. Translating hand-drawn fruit doodles, earthy palettes, and playful typography into fast-loading Liquid code without hurting mobile performance was the core challenge.",
+    "approach": [
+      {
+        "step": 1,
+        "title": "Design translation",
+        "description": "Reworked the Dawn theme from scratch to match the Figma art direction while preserving core theme speed."
+      },
+      {
+        "step": 2,
+        "title": "Catalog and checkout",
+        "description": "Configured juice SKUs, variant packs, 16% bulk discount logic, shipping rules, and Breeze checkout for the Indian market."
+      },
+      {
+        "step": 3,
+        "title": "Mobile tuning and launch",
+        "description": "Optimized illustrated assets and micro-interactions for Instagram-driven mobile traffic, complete with SEO metadata and analytics."
+      }
+    ],
+    "solution": [
+      {
+        "title": "Custom theme architecture",
+        "description": "Bespoke hero sections, product grids, testimonial carousels, FAQ accordions, and origin story narrative blocks."
+      },
+      {
+        "title": "Conversion-ready checkout",
+        "description": "Seamless Breeze checkout integration, Indian payment gateways, shipping rules, and automated pack discounts."
+      },
+      {
+        "title": "Brand micro-interactions",
+        "description": "Lightweight hand-drawn accents and a scrolling cold-pressed marquee tuned for smooth mobile browsing."
+      }
+    ],
+    "outcome": [
+      "Launched a fully operational custom Shopify store on time and within the $500 budget.",
+      "Fast-loading, mobile-first experience tailored for Instagram-driven traffic.",
+      "Complete backend operations including discount logic, reviews, and SEO metadata."
+    ],
+    "builtWith": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS",
+      "Breeze Checkout"
+    ],
+    "nextProject": {
+      "slug": "alpha-eduworld",
+      "title": "Alpha Eduworld"
+    }
+  },
+  {
+    "slug": "alpha-eduworld",
+    "title": "Alpha Eduworld",
+    "tagline": "A centralized web platform automating global medical university admissions.",
+    "category": "Full-stack web application",
+    "meta": {
+      "client": "Alpha Eduworld",
+      "year": "2024",
+      "timeline": "3 weeks",
+      "services": [
+        "Full-stack development",
+        "Web design",
+        "SEO architecture"
+      ],
+      "liveUrl": "https://alphaeduworld.com"
+    },
+    "overview": "Alpha Eduworld places thousands of students in medical universities across 20+ countries. We built a centralized Next.js web application to replace scattered spreadsheets and automate student onboarding, agent pipelines, financial ledgers, and SEO content.",
+    "challenge": "Tracking sensitive student documents, calculating partner agent commissions, and updating marketing pages via scattered emails and spreadsheets created major operational bottlenecks and errors as the company scaled.",
+    "approach": [
+      {
+        "step": 1,
+        "title": "Role-based architecture",
+        "description": "Designed three distinct, authenticated portals tailored for students, partner agents, and internal admins."
+      },
+      {
+        "step": 2,
+        "title": "Workflow automation",
+        "description": "Built secure document uploads, real-time application tracking, and automated commission and payout ledgers."
+      },
+      {
+        "step": 3,
+        "title": "Dynamic SEO engine",
+        "description": "Created a no-code content management flow inside the admin panel to publish and update country pages effortlessly."
+      }
+    ],
+    "solution": [
+      {
+        "title": "Student portal",
+        "description": "Authenticated dashboard for secure academic document uploads, university application tracking, and direct team chat."
+      },
+      {
+        "title": "Agent dashboard",
+        "description": "Dedicated environment for partner agents to onboard student leads and monitor their pipeline in real time."
+      },
+      {
+        "title": "Master admin hub",
+        "description": "Centralized control over applications, document verification, financial ledgers, payouts, and dynamic SEO country pages."
+      }
+    ],
+    "outcome": [
+      "Eliminated reliance on messy spreadsheets and fragmented email threads.",
+      "Provided full pipeline transparency for partner agents and real-time tracking for students.",
+      "Enabled the team to publish and update SEO-friendly country pages without developer help."
+    ],
+    "builtWith": [
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "Tailwind CSS"
+    ],
+    "nextProject": {
+      "slug": "loov",
+      "title": "Loov"
+    }
+  },
+  {
+    "slug": "loov",
+    "title": "Loov",
+    "tagline": "A bespoke AI companion platform with long-term memory and custom avatars.",
+    "category": "AI and full-stack development",
+    "meta": {
+      "client": "Loov",
+      "year": "2025",
+      "timeline": "6 weeks",
+      "services": [
+        "Full-stack engineering",
+        "AI integration",
+        "Web design"
+      ],
+      "liveUrl": "https://www.loov.ai"
+    },
+    "overview": "Loov is an AI-driven platform where users create, customize, and chat with intelligent digital companions. We built a scalable full-stack application combining custom AI personalities, dynamic avatar generation, and context-aware memory.",
+    "challenge": "Standard chatbots forget context quickly and feel generic. The client needed a responsive, secure system capable of remembering past interactions across sessions while generating unique visual identities for every character.",
+    "approach": [
+      {
+        "step": 1,
+        "title": "Personality and memory",
+        "description": "Integrated OpenAI, LangChain, and Pinecone vector storage to power context-aware, multi-session conversations."
+      },
+      {
+        "step": 2,
+        "title": "Visual generation",
+        "description": "Connected Replicate AI to dynamically generate custom avatars in realistic, anime, or fantasy styles from character traits."
+      },
+      {
+        "step": 3,
+        "title": "Management dashboard",
+        "description": "Built a Next.js App Router dashboard backed by Prisma, MongoDB, and Clerk Auth for full user control."
+      }
+    ],
+    "solution": [
+      {
+        "title": "Custom AI personalities",
+        "description": "Users define traits, tone, and custom knowledge data for tailored conversational styles."
+      },
+      {
+        "title": "AI-powered avatars",
+        "description": "On-demand character image generation via Replicate AI matching each companion's unique identity."
+      },
+      {
+        "title": "Long-term vector memory",
+        "description": "Pinecone indexing paired with MongoDB chat history enables natural, evolving conversations across sessions."
+      }
+    ],
+    "outcome": [
+      "Delivered a smooth, context-aware AI chat experience that remembers past sessions.",
+      "Automated unique avatar creation without relying on static profile pictures.",
+      "Secure, scalable architecture allowing users to manage characters and chat histories effortlessly."
+    ],
+    "builtWith": [
+      "Next.js",
+      "LangChain",
+      "OpenAI",
+      "Pinecone",
+      "Replicate AI",
+      "Prisma",
+      "MongoDB",
+      "Clerk",
+      "Tailwind CSS"
+    ],
+    "nextProject": {
+      "slug": "ordit",
+      "title": "Ordit: Order Editor"
+    }
+  }
+]

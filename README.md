@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Goodform Studio
 
-## Getting Started
+A Next.js agency website with landing, services, work, and contact pages.
 
-First, run the development server:
+## Getting started
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Install dependencies with `npm install`, then run `npm run dev`. Open http://localhost:3000.
+
+## Contact form
+
+The contact form sends inquiries to your inbox using the ZeptoMail email API.
+In ZeptoMail, verify your sending domain and create a Mail Agent send mail token.
+Add these server-only variables to `.env.local` and to your hosting environment:
+
+```env
+ZEPTOMAIL_API_URL=https://zeptomail.zoho.com/v1.1/email
+ZEPTOMAIL_TOKEN=your_send_mail_token
+ZEPTOMAIL_FROM=inquiries@your-verified-domain.com
+CONTACT_EMAIL=your-personal-email@example.com
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use the API URL shown in your ZeptoMail Mail Agent for your account's data center.
+The token may include the `Zoho-enczapikey` prefix copied from ZeptoMail, or just
+the token itself. The sender must use your
+verified domain; the recipient can be your personal email address. Replies go
+to the visitor's email address. Restart the server after changing local
+environment variables. A successful submission means ZeptoMail accepted the
+message, not that delivery is guaranteed; check its email logs for bounces.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+The endpoint needs a deployment that supports Next.js route handlers. Before
+launch, configure rate limiting or bot protection at your hosting provider for
+`/api/contact`; the form's hidden field alone does not prevent abuse.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Before launch
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Replace the temporary Goodform Studio name and site metadata with the agency's real details.
+- Update case-study content in `public/works.json`; the work listing, home page, and detail routes are generated from it.
+- Configure ZeptoMail and test delivery to your inbox; add contact details and a booking link if needed. The form does not book calls.
